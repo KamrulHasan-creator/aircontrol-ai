@@ -1,0 +1,206 @@
+2026-08-13 16:07:02,679 [INFO] aircontrol: Starting AirControl AI...
+2026-08-13 16:07:03,033 [ERROR] aircontrol: Hand Landmarker model not found.
+Expected file at: C:\Users\Kamrul Hasan\Downloads\aircontrol-ai\aircontrol-ai\assets\hand_landmarker.task
+See README.md 'Model setup' section for download instructions.
+2026-08-13 16:08:21,162 [INFO] aircontrol: Starting AirControl AI...
+2026-08-13 16:08:21,270 [ERROR] aircontrol: Hand Landmarker model not found.
+Expected file at: C:\Users\Kamrul Hasan\Downloads\aircontrol-ai\aircontrol-ai\assets\hand_landmarker.task
+See README.md 'Model setup' section for download instructions.
+2026-08-13 16:09:29,021 [INFO] aircontrol: Starting AirControl AI...
+2026-08-13 16:09:29,173 [ERROR] aircontrol: Hand Landmarker model not found.
+Expected file at: C:\Users\Kamrul Hasan\Downloads\aircontrol-ai\aircontrol-ai\assets\hand_landmarker.task
+See README.md 'Model setup' section for download instructions.
+2026-08-13 16:12:59,674 [INFO] aircontrol: Starting AirControl AI...
+2026-08-13 16:12:59,881 [INFO] core.hand_tracker: HandLandmarker initialized (num_hands=1).
+2026-08-13 16:12:59,881 [INFO] core.camera: Attempting to open camera index 0
+2026-08-13 16:13:01,774 [INFO] core.camera: Camera 0 opened successfully.
+2026-08-13 16:13:01,774 [INFO] core.mouse_controller: MouseController initialized. Screen size: 1920x1080
+2026-08-13 16:13:15,482 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:13:15,483 [INFO] core.action_manager: [TEST MODE] Would execute: win_d ({})
+2026-08-13 16:13:17,753 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:13:17,753 [INFO] core.action_manager: [TEST MODE] Would execute: win_d ({})
+2026-08-13 16:13:34,551 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:13:34,552 [INFO] core.action_manager: [TEST MODE] Would execute: win_d ({})
+2026-08-13 16:13:36,684 [INFO] core.action_manager: [TEST MODE] Would execute: drag_start ({'norm_x': 0.5536022186279297, 'norm_y': 0.5251836180686951})
+2026-08-13 16:13:36,684 [INFO] core.action_manager: [TEST MODE] Would execute: drag ({'norm_x': 0.5536022186279297, 'norm_y': 0.5251836180686951})
+2026-08-13 16:13:36,827 [INFO] core.action_manager: [TEST MODE] Would execute: drag ({'norm_x': 0.5523820519447327, 'norm_y': 0.5181434154510498})
+2026-08-13 16:13:36,956 [INFO] core.action_manager: [TEST MODE] Would execute: drag ({'norm_x': 0.547598123550415, 'norm_y': 0.5313142538070679})
+2026-08-13 16:13:37,087 [INFO] core.action_manager: [TEST MODE] Would execute: drag ({'norm_x': 0.5444797873497009, 'norm_y': 0.5382072925567627})
+2026-08-13 16:13:37,227 [INFO] core.action_manager: [TEST MODE] Would execute: drag ({'norm_x': 0.5435556173324585, 'norm_y': 0.5343925952911377})
+2026-08-13 16:13:37,358 [INFO] core.action_manager: [TEST MODE] Would execute: drag ({'norm_x': 0.5412548184394836, 'norm_y': 0.5366711616516113})
+2026-08-13 16:13:37,480 [INFO] core.action_manager: [TEST MODE] Would execute: drag ({'norm_x': 0.5398863554000854, 'norm_y': 0.5396355390548706})
+2026-08-13 16:13:37,628 [INFO] core.action_manager: [TEST MODE] Would execute: drag ({'norm_x': 0.538303554058075, 'norm_y': 0.5409026741981506})
+2026-08-13 16:13:37,757 [INFO] core.action_manager: [TEST MODE] Would execute: drag ({'norm_x': 0.5302389860153198, 'norm_y': 0.5465669631958008})
+2026-08-13 16:13:37,880 [INFO] core.action_manager: [TEST MODE] Would execute: drag_end ({})
+2026-08-13 16:13:39,356 [INFO] core.action_manager: [TEST MODE] Would execute: drag_start ({'norm_x': 0.5242466926574707, 'norm_y': 0.5731546878814697})
+2026-08-13 16:13:39,357 [INFO] core.action_manager: [TEST MODE] Would execute: drag ({'norm_x': 0.5242466926574707, 'norm_y': 0.5731546878814697})
+2026-08-13 16:13:39,481 [INFO] core.action_manager: [TEST MODE] Would execute: drag ({'norm_x': 0.5237834453582764, 'norm_y': 0.5725395679473877})
+2026-08-13 16:13:39,625 [INFO] core.action_manager: [TEST MODE] Would execute: drag ({'norm_x': 0.5262530446052551, 'norm_y': 0.5707129836082458})
+2026-08-13 16:13:39,753 [INFO] core.action_manager: [TEST MODE] Would execute: drag_end ({})
+2026-08-13 16:13:48,152 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:13:48,152 [INFO] core.action_manager: [TEST MODE] Would execute: win_d ({})
+2026-08-13 16:13:51,358 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.5472198128700256, 'norm_y': 0.4699549078941345})
+2026-08-13 16:13:52,700 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:14:13,901 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:14:18,029 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:14:21,497 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:14:27,224 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:15:05,900 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:15:08,301 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:15:10,975 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:15:13,230 [INFO] core.gesture_state: Gesture confirmed -> left_click
+2026-08-13 16:15:13,629 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:15:18,303 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:15:21,374 [INFO] core.gesture_state: Gesture confirmed -> right_click
+2026-08-13 16:15:26,969 [INFO] core.gesture_state: Gesture confirmed -> left_click
+2026-08-13 16:15:38,300 [INFO] core.gesture_state: Gesture confirmed -> right_click
+2026-08-13 16:15:44,301 [INFO] core.gesture_state: Gesture confirmed -> alt_tab
+2026-08-13 16:15:45,371 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:15:52,573 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:16:01,640 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:16:18,846 [INFO] core.gesture_state: Gesture confirmed -> left_click
+2026-08-13 16:16:19,913 [INFO] core.gesture_state: Gesture confirmed -> left_click
+2026-08-13 16:16:20,440 [INFO] core.gesture_state: Gesture confirmed -> left_click
+2026-08-13 16:16:20,971 [INFO] core.gesture_state: Gesture confirmed -> left_click
+2026-08-13 16:16:22,844 [INFO] core.gesture_state: Gesture confirmed -> left_click
+2026-08-13 16:16:23,371 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:16:27,775 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:16:34,319 [INFO] core.gesture_state: Gesture confirmed -> right_click
+2026-08-13 16:16:34,718 [INFO] core.gesture_state: Gesture confirmed -> right_click
+2026-08-13 16:16:35,367 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:16:37,517 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:16:43,062 [INFO] aircontrol: Shutting down...
+2026-08-13 16:16:43,327 [INFO] core.camera: Camera released.
+2026-08-13 16:16:43,354 [INFO] core.hand_tracker: HandLandmarker closed.
+2026-08-13 16:17:47,610 [INFO] aircontrol: Starting AirControl AI...
+2026-08-13 16:17:47,769 [INFO] core.hand_tracker: HandLandmarker initialized (num_hands=1).
+2026-08-13 16:17:47,769 [INFO] core.camera: Attempting to open camera index 0
+2026-08-13 16:17:49,044 [INFO] core.camera: Camera 0 opened successfully.
+2026-08-13 16:17:49,045 [INFO] core.mouse_controller: MouseController initialized. Screen size: 1920x1080
+2026-08-13 16:17:51,101 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.6281405687332153, 'norm_y': 0.33186233043670654})
+2026-08-13 16:17:51,210 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.6070109009742737, 'norm_y': 0.35918110609054565})
+2026-08-13 16:17:51,353 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.5674152970314026, 'norm_y': 0.3935769498348236})
+2026-08-13 16:17:51,482 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.5442528128623962, 'norm_y': 0.38849180936813354})
+2026-08-13 16:17:51,610 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.5470133423805237, 'norm_y': 0.3858192563056946})
+2026-08-13 16:17:51,763 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.5517325401306152, 'norm_y': 0.38834500312805176})
+2026-08-13 16:17:51,886 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.5610793828964233, 'norm_y': 0.38904255628585815})
+2026-08-13 16:17:52,016 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.5632114410400391, 'norm_y': 0.38686078786849976})
+2026-08-13 16:17:52,153 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.5639382004737854, 'norm_y': 0.38372138142585754})
+2026-08-13 16:17:52,284 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.5802085399627686, 'norm_y': 0.3889170289039612})
+2026-08-13 16:17:52,417 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.5828494429588318, 'norm_y': 0.39809826016426086})
+2026-08-13 16:17:52,553 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.5518879890441895, 'norm_y': 0.4289020597934723})
+2026-08-13 16:17:52,683 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.5736846327781677, 'norm_y': 0.3742769956588745})
+2026-08-13 16:17:52,816 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.5890196561813354, 'norm_y': 0.36721473932266235})
+2026-08-13 16:17:52,961 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.5872219204902649, 'norm_y': 0.3600841164588928})
+2026-08-13 16:17:53,080 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.5856678485870361, 'norm_y': 0.3646169900894165})
+2026-08-13 16:17:53,209 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.5891919732093811, 'norm_y': 0.3602636158466339})
+2026-08-13 16:17:53,358 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.5893115997314453, 'norm_y': 0.35806599259376526})
+2026-08-13 16:17:53,481 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.5962516069412231, 'norm_y': 0.35844194889068604})
+2026-08-13 16:17:53,611 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': 0.6176407337188721, 'norm_y': 0.3519250452518463})
+2026-08-13 16:17:59,352 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': -0.01756766438484192, 'norm_y': 0.5782837271690369})
+2026-08-13 16:17:59,485 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': -0.016470760107040405, 'norm_y': 0.5863902568817139})
+2026-08-13 16:17:59,758 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': -0.04409101605415344, 'norm_y': 0.7718761563301086})
+2026-08-13 16:17:59,882 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': -0.08253680169582367, 'norm_y': 0.8781895637512207})
+2026-08-13 16:18:00,162 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': -0.11306807398796082, 'norm_y': 0.8545398116111755})
+2026-08-13 16:18:00,284 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': -0.09474891424179077, 'norm_y': 0.8703307509422302})
+2026-08-13 16:18:00,416 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': -0.11923623085021973, 'norm_y': 0.8050156235694885})
+2026-08-13 16:18:00,553 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': -0.10500594973564148, 'norm_y': 0.8082713484764099})
+2026-08-13 16:18:00,681 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': -0.09794862568378448, 'norm_y': 0.8081120252609253})
+2026-08-13 16:18:00,809 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': -0.10855436325073242, 'norm_y': 0.6918603181838989})
+2026-08-13 16:18:00,953 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': -0.10909762978553772, 'norm_y': 0.6443778276443481})
+2026-08-13 16:18:01,086 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': -0.11791382730007172, 'norm_y': 0.6002184152603149})
+2026-08-13 16:18:01,210 [INFO] core.action_manager: [TEST MODE] Would execute: move_cursor ({'norm_x': -0.1078600287437439, 'norm_y': 0.6119200587272644})
+2026-08-13 16:18:20,959 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:18:49,785 [INFO] aircontrol: Shutting down...
+2026-08-13 16:18:50,052 [INFO] core.camera: Camera released.
+2026-08-13 16:18:50,070 [INFO] core.hand_tracker: HandLandmarker closed.
+2026-08-13 16:19:32,067 [INFO] aircontrol: Starting AirControl AI...
+2026-08-13 16:19:32,302 [INFO] core.hand_tracker: HandLandmarker initialized (num_hands=1).
+2026-08-13 16:19:32,303 [INFO] core.camera: Attempting to open camera index 0
+2026-08-13 16:19:33,955 [INFO] core.camera: Camera 0 opened successfully.
+2026-08-13 16:19:33,956 [INFO] core.mouse_controller: MouseController initialized. Screen size: 1920x1080
+2026-08-13 16:20:05,338 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:20:27,870 [INFO] core.gesture_state: Gesture confirmed -> double_click
+2026-08-13 16:20:31,874 [INFO] core.gesture_state: Gesture confirmed -> right_click
+2026-08-13 16:20:41,201 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:20:44,799 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:20:48,144 [INFO] core.gesture_state: Gesture confirmed -> alt_tab
+2026-08-13 16:20:52,940 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:21:10,012 [INFO] core.gesture_state: Gesture confirmed -> right_click
+2026-08-13 16:21:28,147 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:21:30,830 [INFO] core.gesture_state: Gesture confirmed -> right_click
+2026-08-13 16:21:32,143 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:21:36,422 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:21:49,502 [INFO] core.gesture_state: Gesture confirmed -> left_click
+2026-08-13 16:21:50,415 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:21:52,304 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-13 16:22:03,304 [INFO] aircontrol: Shutting down...
+2026-08-13 16:22:03,607 [INFO] core.camera: Camera released.
+2026-08-13 16:22:03,626 [INFO] core.hand_tracker: HandLandmarker closed.
+2026-08-16 15:57:39,327 [INFO] aircontrol: Starting AirControl AI...
+2026-08-16 15:57:39,747 [INFO] core.hand_tracker: HandLandmarker initialized (num_hands=1).
+2026-08-16 15:57:39,748 [INFO] core.camera: Attempting to open camera index 0
+2026-08-16 15:57:41,497 [INFO] core.camera: Camera 0 opened successfully.
+2026-08-16 15:57:41,497 [INFO] core.mouse_controller: MouseController initialized. Screen size: 1920x1080
+2026-08-16 15:58:53,875 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 15:58:58,021 [INFO] core.gesture_state: Gesture confirmed -> left_click
+2026-08-16 15:59:24,295 [INFO] core.gesture_state: Gesture confirmed -> double_click
+2026-08-16 15:59:26,419 [INFO] core.gesture_state: Gesture confirmed -> right_click
+2026-08-16 15:59:34,962 [INFO] core.gesture_state: Gesture state reset while dragging -> releasing drag.
+2026-08-16 15:59:39,097 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:00:05,163 [INFO] aircontrol: Shutting down...
+2026-08-16 16:00:05,433 [INFO] core.camera: Camera released.
+2026-08-16 16:00:05,444 [INFO] core.hand_tracker: HandLandmarker closed.
+2026-08-16 16:03:51,600 [INFO] aircontrol: Starting AirControl AI...
+2026-08-16 16:03:51,758 [INFO] core.hand_tracker: HandLandmarker initialized (num_hands=1).
+2026-08-16 16:03:51,758 [INFO] core.camera: Attempting to open camera index 0
+2026-08-16 16:03:53,116 [INFO] core.camera: Camera 0 opened successfully.
+2026-08-16 16:03:53,117 [INFO] core.mouse_controller: MouseController initialized. Screen size: 1920x1080
+2026-08-16 16:03:57,289 [INFO] core.gesture_state: Gesture confirmed -> left_click
+2026-08-16 16:04:13,053 [INFO] core.mouse_controller: Drag started.
+2026-08-16 16:04:13,432 [INFO] core.mouse_controller: Drag ended.
+2026-08-16 16:04:40,758 [INFO] core.gesture_state: Gesture confirmed -> left_click
+2026-08-16 16:05:05,701 [INFO] core.gesture_state: Gesture confirmed -> left_click
+2026-08-16 16:05:42,384 [INFO] aircontrol: Shutting down...
+2026-08-16 16:05:42,673 [INFO] core.camera: Camera released.
+2026-08-16 16:05:42,688 [INFO] core.hand_tracker: HandLandmarker closed.
+2026-08-16 16:06:53,591 [INFO] aircontrol: Starting AirControl AI...
+2026-08-16 16:06:53,723 [INFO] core.hand_tracker: HandLandmarker initialized (num_hands=1).
+2026-08-16 16:06:53,723 [INFO] core.camera: Attempting to open camera index 0
+2026-08-16 16:06:54,970 [INFO] core.camera: Camera 0 opened successfully.
+2026-08-16 16:06:54,971 [INFO] core.mouse_controller: MouseController initialized. Screen size: 1920x1080
+2026-08-16 16:07:37,815 [INFO] core.gesture_state: Gesture confirmed -> right_click
+2026-08-16 16:07:38,489 [INFO] core.gesture_state: Gesture confirmed -> right_click
+2026-08-16 16:09:08,510 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:09:12,911 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:09:18,233 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:09:20,233 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:09:23,033 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:09:28,364 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:09:29,033 [INFO] core.gesture_state: Gesture confirmed -> alt_tab
+2026-08-16 16:10:42,540 [INFO] aircontrol: Shutting down...
+2026-08-16 16:10:42,813 [INFO] core.camera: Camera released.
+2026-08-16 16:10:42,820 [INFO] core.hand_tracker: HandLandmarker closed.
+2026-08-16 16:11:54,855 [INFO] aircontrol: Starting AirControl AI...
+2026-08-16 16:11:55,185 [INFO] core.hand_tracker: HandLandmarker initialized (num_hands=1).
+2026-08-16 16:11:55,186 [INFO] core.camera: Attempting to open camera index 0
+2026-08-16 16:11:57,400 [INFO] core.camera: Camera 0 opened successfully.
+2026-08-16 16:11:57,401 [INFO] core.mouse_controller: MouseController initialized. Screen size: 1920x1080
+2026-08-16 16:12:07,467 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:12:29,876 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:13:05,454 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:13:06,932 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:13:16,816 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:13:45,321 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:13:59,863 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:14:18,128 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:14:37,999 [INFO] core.gesture_state: Gesture confirmed -> right_click
+2026-08-16 16:14:38,940 [INFO] core.gesture_state: Gesture confirmed -> right_click
+2026-08-16 16:14:41,467 [INFO] core.gesture_state: Gesture confirmed -> right_click
+2026-08-16 16:14:48,811 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:15:02,950 [INFO] core.gesture_state: Gesture confirmed -> left_click
+2026-08-16 16:15:20,145 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:16:04,683 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:16:08,936 [INFO] core.gesture_state: Gesture confirmed -> double_click
+2026-08-16 16:16:22,136 [INFO] core.gesture_state: Gesture confirmed -> win_d
+2026-08-16 16:16:27,336 [INFO] core.gesture_state: Gesture confirmed -> win_d
